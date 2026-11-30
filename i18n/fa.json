@@ -5,6 +5,7 @@
 			"Darafsh",
 			"FarsiNevis",
 			"Jeeputer",
+			"LProfo",
 			"Nightdevil"
 		]
 	},
@@ -20,7 +21,7 @@
 	"export-as": "برون‌بری به‌عنوان:",
 	"global-search": "جستجوی سراسری",
 	"global-search-advert": "تولید با استفاده از $1 در $2",
-	"global-search-desc": "در متن خام (ویکی‌تکست) همهٔ پروژه‌های ویکی‌مدیا جستجو کنید.",
+	"global-search-desc": "در متن خام (ویکی‌متن) همهٔ پروژه‌های ویکی‌مدیا جستجو کنید.",
 	"help-translate": "برای ترجمه کمک کنید",
 	"important-notes": "نکات مهم:",
 	"important-notes-cached": "نتایج برای مدت $1 {{PLURAL:$1|دقیقه}} در کش ذخیره می‌شوند.",
