@@ -4,7 +4,8 @@
 			"BaRaN6161 TURK",
 			"Hedda",
 			"Mirzali",
-			"MrSchipunov"
+			"MrSchipunov",
+			"Wooze"
 		]
 	},
 	"back": "Geri",
@@ -23,7 +24,7 @@
 	"help-translate": "Çeviriye yardım edin",
 	"important-notes": "Önemli notlar:",
 	"important-notes-cached": "Sonuçlar $1 {{PLURAL:$1|dakika|dakika}} için önbelleğe alınır.",
-	"important-notes-lag": "Sonuçlar, genellikle yaklaşık $1 {{PLURAL:$1|dakika|dakika}} ürünün gerisinde kalabilir",
+	"important-notes-lag": "Sonuçlar üretimden genellikle yaklaşık $1 {{PLURAL:$1|dakika|dakika}} geride kalıyor olabilir.",
 	"important-notes-specific": "Arama terimlerinizi olabildiğince belirgin hale getirin. Ne kadar çok sonuç çıkarsa o kadar beklemeniz gerekecek.",
 	"json": "JSON",
 	"login": "Oturum aç",
